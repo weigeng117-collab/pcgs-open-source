@@ -1,0 +1,3 @@
+import {artifactConfig} from './scripts/playwright-artifacts';
+import {defineConfig} from '@playwright/test';
+export default defineConfig(artifactConfig('performance',{testDir:'./e2e',testMatch:'universe-performance.spec.ts',workers:1,timeout:180000,reporter:[['list'],['json',{outputFile:'output/performance/report.json'}]],outputDir:'output/performance/run',use:{baseURL:'http://127.0.0.1:3104',channel:'chromium',trace:'on',video:'off'},projects:[{name:'desktop-1920',use:{viewport:{width:1920,height:1080},deviceScaleFactor:1}},{name:'mobile-simulated',use:{viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true}}]}));

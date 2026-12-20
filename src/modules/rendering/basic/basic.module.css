@@ -1,0 +1,6 @@
+.root{position:relative;width:100%;height:100%;min-height:0;overflow:hidden;background:#0b141b;touch-action:none}
+.labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.labels span{position:absolute;display:none;width:104px;height:24px;line-height:22px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 6px;border:1px solid #73909d;border-radius:4px;background:#14212b;color:#e5eef1;text-align:center;font:12px/22px system-ui,sans-serif;box-sizing:border-box}
+.labels span[data-selected=true]{border-color:#ffd699;color:#ffd699}
+.message{padding:24px;color:#e5eef1;line-height:1.7}
+.accessible{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

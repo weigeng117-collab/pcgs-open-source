@@ -1,0 +1,12 @@
+.page{height:100svh;min-height:600px;display:grid;grid-template-rows:auto minmax(0,1fr);padding:20px;gap:16px;background:#0b141b;color:#e5eef1;font-family:system-ui,"Microsoft YaHei",sans-serif;box-sizing:border-box}
+.header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.header p{margin:0 0 4px;font-size:12px;color:#9cb2bf}.header h1{margin:0;font:28px/1.25 "Songti SC",SimSun,serif}.header a{color:#9cb2bf;font-size:13px}
+.workspace{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 300px;border:1px solid #334853;border-radius:8px;overflow:hidden}
+.scene{min-height:0;min-width:0}.scene>p{padding:24px}
+.panel{min-height:0;overflow:auto;padding:20px;background:#14212b;display:flex;flex-direction:column;gap:16px}
+.caption{margin:0;color:#9cb2bf;font-size:12px;line-height:1.7}.counts{margin:0;font-size:12px}.counts>div{display:flex;justify-content:space-between;gap:12px;margin:6px 0}.counts dd{margin:0;font-family:monospace}
+.panel label{display:grid;gap:6px;font-size:13px}.panel select,.actions button{max-width:100%;min-width:0;background:#0b141b;border:1px solid #607d8c;color:#e5eef1;border-radius:4px;padding:10px;font:inherit}
+.panel select:focus-visible,.actions button:focus-visible,.header a:focus-visible{outline:2px solid #ffd699;outline-offset:2px}
+.detail{border-left:2px solid #ffd699;padding-left:12px}.detail h2{font-size:16px;margin:0 0 8px;color:#ffd699}.detail p{font-size:12px;line-height:1.6;margin:4px 0;overflow-wrap:anywhere}
+.actions{display:flex;gap:8px}.actions button{flex:1;font-size:12px;cursor:pointer}.actions button:disabled{opacity:.5}
+@media(max-width:700px){.page{padding:12px;gap:10px}.header h1{font-size:23px}.header a{font-size:12px}.workspace{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,60%) minmax(0,40%)}.panel{padding:12px;gap:10px}.detail p:last-child{display:none}.caption{font-size:11px}.counts>div{margin:3px 0}}

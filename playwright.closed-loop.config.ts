@@ -1,0 +1,3 @@
+import {artifactConfig} from './scripts/playwright-artifacts';
+import {defineConfig} from '@playwright/test';
+export default defineConfig(artifactConfig('closed-loop',{testDir:'./e2e',testMatch:['closed-loop.spec.ts'],fullyParallel:false,workers:1,timeout:120000,reporter:[['list'],['json',{outputFile:'output/closed-loop/e2e.json'}]],outputDir:'output/closed-loop/e2e',use:{baseURL:'http://127.0.0.1:3104',channel:'chromium',video:{mode:'on',size:{width:1440,height:900}},trace:'on',screenshot:'only-on-failure'},projects:[{name:'desktop',use:{viewport:{width:1440,height:900},deviceScaleFactor:1}},{name:'mobile',use:{viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true}}]}));

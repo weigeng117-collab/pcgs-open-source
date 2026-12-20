@@ -1,0 +1,4 @@
+import {defineConfig} from '@playwright/test';
+import {artifactConfig} from './scripts/playwright-artifacts';
+import path from 'node:path';
+export default defineConfig(artifactConfig('device-sync',{globalTeardown:'./scripts/device-test-cleanup.ts',testDir:'./e2e',testMatch:'device-sync.spec.ts',workers:1,timeout:90000,use:{baseURL:'http://127.0.0.1:3123',channel:'chromium'},projects:[{name:'desktop'},{name:'phone-ipad-simulated',use:{viewport:{width:390,height:844},isMobile:true,hasTouch:true}}],webServer:{command:'node node_modules/next/dist/bin/next start --hostname 127.0.0.1 --port 3123',url:'http://127.0.0.1:3123',reuseExistingServer:false,env:{PCGS_SYNTHETIC:'1',PCGS_DEEPSEEK_CONFIG:path.resolve('.artifacts/device-sync/server-data/provider.json'),PCGS_PROVIDER_FIXTURE:path.resolve('.artifacts/device-sync/server-data/provider-response.json'),PCGS_DEVICE_ORIGIN:'http://127.0.0.1:3123',PCGS_DEVICE_DATA_DIR:path.resolve('.artifacts/device-sync/server-data')}}}));

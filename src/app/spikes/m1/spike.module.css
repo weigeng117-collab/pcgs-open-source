@@ -1,0 +1,319 @@
+.spikePage {
+  width: min(1480px, calc(100% - 32px));
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 28px 0 24px;
+}
+
+.header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 22px;
+}
+
+.header h1 {
+  max-width: none;
+  font-family: ui-serif, "Noto Serif CJK SC", "Songti SC", serif;
+  font-size: clamp(2.15rem, 5vw, 4.8rem);
+  font-weight: 460;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+.eyebrow,
+.controlLabel {
+  margin: 0 0 12px;
+  color: #8ee8c7;
+  font: 700 0.68rem/1.2 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.intro {
+  max-width: 760px;
+  margin: 14px 0 0;
+  color: #91a4ad;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.homeLink,
+.controls button {
+  border: 1px solid rgba(166, 205, 204, 0.22);
+  color: #dfeceb;
+  background: rgba(7, 17, 21, 0.76);
+  text-decoration: none;
+}
+
+.homeLink {
+  min-height: 44px;
+  padding: 12px 16px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  height: calc(100svh - 24px);
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid rgba(166, 205, 204, 0.17);
+  border-radius: 22px;
+  background: rgba(5, 12, 15, 0.86);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.34);
+}
+
+.scenePanel {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border-right: 1px solid rgba(166, 205, 204, 0.14);
+}
+
+.scenePanel :global(.m1-scene-host) {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+}
+
+.scenePanel :global(.m1-scene-host canvas) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+
+.scenePanel :global(.m1-label-layer) {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.scenePanel :global(.m1-label-layer span) {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 3px 7px;
+  border: 1px solid rgba(181, 235, 220, 0.18);
+  border-radius: 999px;
+  color: #d9f7ee;
+  background: rgba(5, 13, 16, 0.72);
+  font-size: 12px;
+  white-space: nowrap;
+  width: 80px;
+  height: 24px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.sceneCaption {
+  position: absolute;
+  right: 16px;
+  bottom: 14px;
+  left: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.sceneCaption span {
+  padding: 6px 9px;
+  border: 1px solid rgba(166, 205, 204, 0.12);
+  border-radius: 999px;
+  color: #799099;
+  background: rgba(5, 12, 15, 0.68);
+  font: 0.62rem ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.loading {
+  display: grid;
+  min-height: 620px;
+  place-items: center;
+  color: #8ee8c7;
+}
+
+.controls {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  flex-direction: column;
+  gap: 24px;
+  padding: 22px;
+  background: linear-gradient(180deg, rgba(14, 26, 30, 0.94), rgba(5, 12, 15, 0.98));
+}
+
+.controlBlock {
+  min-width: 0;
+}
+
+.pathButtons,
+.actionGrid {
+  display: grid;
+  gap: 7px;
+}
+
+.pathButtons button,
+.actionGrid button {
+  min-height: 44px;
+  border-radius: 10px;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  transition: border-color 150ms ease, background 150ms ease, transform 150ms ease;
+}
+
+.pathButtons button {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  align-items: center;
+  padding: 9px 12px;
+}
+
+.pathButtons span {
+  color: #69ab9f;
+  font: 0.66rem ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.pathButtons button:hover,
+.pathButtons button:focus-visible,
+.actionGrid button:hover,
+.actionGrid button:focus-visible {
+  border-color: rgba(142, 232, 199, 0.62);
+  background: rgba(32, 64, 63, 0.55);
+  outline: none;
+}
+
+.pathButtons button:active,
+.actionGrid button:active {
+  transform: translateY(1px);
+}
+
+.actionGrid {
+  grid-template-columns: 1fr 1fr;
+}
+
+.actionGrid button {
+  padding: 9px 10px;
+  text-align: center;
+}
+
+.actionGrid button:last-child {
+  grid-column: span 2;
+}
+
+.readout {
+  margin-top: auto;
+  color: #a9bcc3;
+  font-size: 0.72rem;
+  line-height: 1.45;
+}
+
+.readout > p {
+  min-height: 3.2em;
+  margin: 0 0 12px;
+  color: #d8e7e7;
+}
+
+.readout dl {
+  display: grid;
+  gap: 1px;
+  margin: 0;
+  background: rgba(166, 205, 204, 0.1);
+}
+
+.readout dl div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  padding: 7px 9px;
+  background: #091317;
+}
+
+.readout dt,
+.readout dd {
+  min-width: 0;
+  margin: 0;
+}
+
+.readout dt {
+  color: #6e858d;
+}
+
+.readout dd {
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1fr) 280px;
+  }
+}
+
+@media (max-width: 700px) {
+  .spikePage {
+    width: 100%;
+    padding: 16px 12px 12px;
+  }
+
+  .header {
+    display: block;
+  }
+
+  .header h1 {
+    font-size: clamp(2.05rem, 11vw, 3.15rem);
+  }
+
+  .intro {
+    margin-bottom: 16px;
+  }
+
+  .homeLink {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .workspace {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 58% 42%;
+    overflow: hidden;
+    border-radius: 16px;
+  }
+
+  .scenePanel {
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid rgba(166, 205, 204, 0.14);
+  }
+
+  .loading {
+    min-height: 56svh;
+  }
+
+  .controls {
+    padding: 18px;
+  }
+
+  .pathButtons {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .pathButtons button:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pathButtons button,
+  .actionGrid button {
+    transition: none;
+  }
+}

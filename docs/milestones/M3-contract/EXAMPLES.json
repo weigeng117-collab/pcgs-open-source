@@ -1,0 +1,852 @@
+{
+  "fixtures": {
+    "F2": {
+      "graphVersion": 1,
+      "communityVersion": 1,
+      "nodes": [
+        {
+          "id": "a",
+          "canonicalKey": "concept:a",
+          "type": "concept",
+          "title": "a",
+          "summary": "Synthetic",
+          "importance": 0.5,
+          "confidence": 1,
+          "pinned": false,
+          "metadata": {}
+        },
+        {
+          "id": "s",
+          "canonicalKey": "concept:s",
+          "type": "concept",
+          "title": "s",
+          "summary": "Synthetic",
+          "importance": 0.5,
+          "confidence": 1,
+          "pinned": false,
+          "metadata": {}
+        },
+        {
+          "id": "b",
+          "canonicalKey": "concept:b",
+          "type": "concept",
+          "title": "b",
+          "summary": "Synthetic",
+          "importance": 0.5,
+          "confidence": 1,
+          "pinned": false,
+          "metadata": {}
+        },
+        {
+          "id": "r",
+          "canonicalKey": "concept:r",
+          "type": "concept",
+          "title": "r",
+          "summary": "Synthetic",
+          "importance": 0.5,
+          "confidence": 1,
+          "pinned": true,
+          "metadata": {}
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "sourceId": "a",
+          "targetId": "s",
+          "relationType": "related_to",
+          "weight": 0.5,
+          "confidence": 1,
+          "validFrom": "2026-09-09T00:00:00.000Z",
+          "validTo": null,
+          "txFrom": "2026-09-09T00:00:00.000Z",
+          "txTo": null,
+          "evidenceIds": [
+            "ev1"
+          ],
+          "metadata": {}
+        },
+        {
+          "id": "e2",
+          "sourceId": "s",
+          "targetId": "b",
+          "relationType": "related_to",
+          "weight": 0.5,
+          "confidence": 1,
+          "validFrom": "2026-09-09T00:00:00.000Z",
+          "validTo": null,
+          "txFrom": "2026-09-09T00:00:00.000Z",
+          "txTo": null,
+          "evidenceIds": [
+            "ev2"
+          ],
+          "metadata": {}
+        },
+        {
+          "id": "e3",
+          "sourceId": "b",
+          "targetId": "a",
+          "relationType": "related_to",
+          "weight": 0.5,
+          "confidence": 1,
+          "validFrom": "2026-09-09T00:00:00.000Z",
+          "validTo": null,
+          "txFrom": "2026-09-09T00:00:00.000Z",
+          "txTo": null,
+          "evidenceIds": [
+            "ev3"
+          ],
+          "metadata": {}
+        }
+      ],
+      "episodes": [
+        {
+          "id": "ep",
+          "sourceType": "system",
+          "sourceRef": "mock://m3-contract",
+          "rawContent": "Synthetic",
+          "occurredAt": "2026-09-09T00:00:00.000Z",
+          "recordedAt": "2026-09-09T00:00:00.000Z",
+          "contentHash": "synthetic-example",
+          "metadata": {}
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ev1",
+          "episodeId": "ep",
+          "nodeId": null,
+          "edgeId": "e1",
+          "evidenceText": "Synthetic",
+          "offsets": null,
+          "metadata": {}
+        },
+        {
+          "id": "ev2",
+          "episodeId": "ep",
+          "nodeId": null,
+          "edgeId": "e2",
+          "evidenceText": "Synthetic",
+          "offsets": null,
+          "metadata": {}
+        },
+        {
+          "id": "ev3",
+          "episodeId": "ep",
+          "nodeId": null,
+          "edgeId": "e3",
+          "evidenceText": "Synthetic",
+          "offsets": null,
+          "metadata": {}
+        }
+      ],
+      "communities": [
+        {
+          "id": "A",
+          "name": "A",
+          "level": 0,
+          "parentId": null,
+          "algorithm": "seeded",
+          "snapshotVersion": 1,
+          "metadata": {}
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "level": 0,
+          "parentId": null,
+          "algorithm": "seeded",
+          "snapshotVersion": 1,
+          "metadata": {}
+        },
+        {
+          "id": "R",
+          "name": "R",
+          "level": 0,
+          "parentId": null,
+          "algorithm": "seeded",
+          "snapshotVersion": 1,
+          "metadata": {}
+        }
+      ],
+      "memberships": [
+        {
+          "nodeId": "a",
+          "communityId": "A",
+          "score": 1,
+          "snapshotVersion": 1
+        },
+        {
+          "nodeId": "s",
+          "communityId": "A",
+          "score": 1,
+          "snapshotVersion": 1
+        },
+        {
+          "nodeId": "s",
+          "communityId": "B",
+          "score": 1,
+          "snapshotVersion": 1
+        },
+        {
+          "nodeId": "b",
+          "communityId": "B",
+          "score": 1,
+          "snapshotVersion": 1
+        },
+        {
+          "nodeId": "r",
+          "communityId": "R",
+          "score": 1,
+          "snapshotVersion": 1
+        }
+      ]
+    },
+    "F3": {
+      "graphVersion": 1,
+      "communityVersion": 1,
+      "nodes": [
+        {
+          "id": "a",
+          "canonicalKey": "concept:a",
+          "type": "concept",
+          "title": "a",
+          "summary": "Synthetic",
+          "importance": 0.5,
+          "confidence": 1,
+          "pinned": false,
+          "metadata": {}
+        },
+        {
+          "id": "b1",
+          "canonicalKey": "concept:b1",
+          "type": "concept",
+          "title": "b1",
+          "summary": "Synthetic",
+          "importance": 0.5,
+          "confidence": 1,
+          "pinned": false,
+          "metadata": {}
+        },
+        {
+          "id": "b2",
+          "canonicalKey": "concept:b2",
+          "type": "concept",
+          "title": "b2",
+          "summary": "Synthetic",
+          "importance": 0.5,
+          "confidence": 1,
+          "pinned": false,
+          "metadata": {}
+        },
+        {
+          "id": "c",
+          "canonicalKey": "concept:c",
+          "type": "concept",
+          "title": "c",
+          "summary": "Synthetic",
+          "importance": 0.5,
+          "confidence": 1,
+          "pinned": false,
+          "metadata": {}
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1",
+          "sourceId": "a",
+          "targetId": "b1",
+          "relationType": "related_to",
+          "weight": 0.5,
+          "confidence": 1,
+          "validFrom": "2026-09-09T00:00:00.000Z",
+          "validTo": null,
+          "txFrom": "2026-09-09T00:00:00.000Z",
+          "txTo": null,
+          "evidenceIds": [
+            "ev1"
+          ],
+          "metadata": {}
+        },
+        {
+          "id": "e2",
+          "sourceId": "b2",
+          "targetId": "c",
+          "relationType": "related_to",
+          "weight": 0.5,
+          "confidence": 1,
+          "validFrom": "2026-09-09T00:00:00.000Z",
+          "validTo": null,
+          "txFrom": "2026-09-09T00:00:00.000Z",
+          "txTo": null,
+          "evidenceIds": [
+            "ev2"
+          ],
+          "metadata": {}
+        }
+      ],
+      "episodes": [
+        {
+          "id": "ep",
+          "sourceType": "system",
+          "sourceRef": "mock://m3-contract",
+          "rawContent": "Synthetic",
+          "occurredAt": "2026-09-09T00:00:00.000Z",
+          "recordedAt": "2026-09-09T00:00:00.000Z",
+          "contentHash": "synthetic-example",
+          "metadata": {}
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ev1",
+          "episodeId": "ep",
+          "nodeId": null,
+          "edgeId": "e1",
+          "evidenceText": "Synthetic",
+          "offsets": null,
+          "metadata": {}
+        },
+        {
+          "id": "ev2",
+          "episodeId": "ep",
+          "nodeId": null,
+          "edgeId": "e2",
+          "evidenceText": "Synthetic",
+          "offsets": null,
+          "metadata": {}
+        }
+      ],
+      "communities": [
+        {
+          "id": "A",
+          "name": "A",
+          "level": 0,
+          "parentId": null,
+          "algorithm": "seeded",
+          "snapshotVersion": 1,
+          "metadata": {}
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "level": 0,
+          "parentId": null,
+          "algorithm": "seeded",
+          "snapshotVersion": 1,
+          "metadata": {}
+        },
+        {
+          "id": "C",
+          "name": "C",
+          "level": 0,
+          "parentId": null,
+          "algorithm": "seeded",
+          "snapshotVersion": 1,
+          "metadata": {}
+        }
+      ],
+      "memberships": [
+        {
+          "nodeId": "a",
+          "communityId": "A",
+          "score": 1,
+          "snapshotVersion": 1
+        },
+        {
+          "nodeId": "b1",
+          "communityId": "B",
+          "score": 1,
+          "snapshotVersion": 1
+        },
+        {
+          "nodeId": "b2",
+          "communityId": "B",
+          "score": 1,
+          "snapshotVersion": 1
+        },
+        {
+          "nodeId": "c",
+          "communityId": "C",
+          "score": 1,
+          "snapshotVersion": 1
+        }
+      ]
+    }
+  },
+  "layoutPolicyConfigs": {
+    "F2": {
+      "coordinate": {
+        "sourceId": "example-F2",
+        "seed": "m3-example",
+        "context": "m3",
+        "spawnRadius": 1,
+        "anchorRadius": 12,
+        "nodeAnchors": {}
+      },
+      "local": {
+        "backendRevision": "m2-c02",
+        "maxTicks": 10000,
+        "maxMs": 1000,
+        "sliceMs": 1,
+        "alphaDecay": 0.1
+      },
+      "anchorRevision": "m3-anchor-v1"
+    },
+    "F3": {
+      "coordinate": {
+        "sourceId": "example-F3",
+        "seed": "m3-example",
+        "context": "m3",
+        "spawnRadius": 1,
+        "anchorRadius": 12,
+        "nodeAnchors": {}
+      },
+      "local": {
+        "backendRevision": "m2-c02",
+        "maxTicks": 10000,
+        "maxMs": 1000,
+        "sliceMs": 1,
+        "alphaDecay": 0.1
+      },
+      "anchorRevision": "m3-anchor-v1"
+    }
+  },
+  "request": {
+    "source": {
+      "sourceId": "example-F3",
+      "contentDigest": "d7f161d0ea7f856af3431cb4dcd91264716db398fbb02a591b19585fcb97c614"
+    },
+    "versions": {
+      "graphVersion": 1,
+      "communityVersion": 1,
+      "layoutVersion": 1
+    },
+    "policy": {
+      "projectionRevision": "m3-projection-v1",
+      "layoutPolicyKey": "example-F3-layout",
+      "layoutPolicyDigest": "a70d1a7fb9d13a6f6450c84302d1e2bcf35f9ef7560895485c1dcff2799d4fb2"
+    },
+    "intent": {
+      "selectedNodeId": null,
+      "focusNodeId": null,
+      "expandedCommunityIds": [],
+      "lod": 1,
+      "excludedNodeIds": [],
+      "excludedEdgeIds": [],
+      "requiredBridges": [],
+      "contextLandmarkIds": [],
+      "budget": {
+        "device": "mobile",
+        "entities": 3,
+        "drawnEdges": 2,
+        "witnessEdges": 2,
+        "labels": 0
+      }
+    }
+  },
+  "projection": {
+    "status": "success",
+    "identity": {
+      "source": {
+        "sourceId": "example-F3",
+        "contentDigest": "d7f161d0ea7f856af3431cb4dcd91264716db398fbb02a591b19585fcb97c614"
+      },
+      "versions": {
+        "graphVersion": 1,
+        "communityVersion": 1,
+        "layoutVersion": 1
+      },
+      "policy": {
+        "projectionRevision": "m3-projection-v1",
+        "layoutPolicyKey": "example-F3-layout",
+        "layoutPolicyDigest": "a70d1a7fb9d13a6f6450c84302d1e2bcf35f9ef7560895485c1dcff2799d4fb2"
+      },
+      "requestDigest": "7bbd153137ba2796d030aad98545899b17d4b7f6fc632c71fed02b7828851316"
+    },
+    "intent": {
+      "selectedNodeId": null,
+      "focusNodeId": null,
+      "expandedCommunityIds": [],
+      "lod": 1,
+      "excludedNodeIds": [],
+      "excludedEdgeIds": [],
+      "requiredBridges": [],
+      "contextLandmarkIds": [],
+      "budget": {
+        "device": "mobile",
+        "entities": 3,
+        "drawnEdges": 2,
+        "witnessEdges": 2,
+        "labels": 0
+      }
+    },
+    "graph": {
+      "graphVersion": 1,
+      "communityVersion": 1,
+      "layoutVersion": 1,
+      "focusNodeId": null,
+      "lod": 1,
+      "nodes": [],
+      "edges": [],
+      "supernodes": [
+        {
+          "id": "A",
+          "communityId": "A",
+          "title": "A",
+          "memberCount": 1,
+          "importance": 0.5
+        },
+        {
+          "id": "B",
+          "communityId": "B",
+          "title": "B",
+          "memberCount": 2,
+          "importance": 0.5
+        },
+        {
+          "id": "C",
+          "communityId": "C",
+          "title": "C",
+          "memberCount": 1,
+          "importance": 0.5
+        }
+      ],
+      "bridges": []
+    },
+    "nodeReasons": [],
+    "summaries": [
+      {
+        "id": "[\"supernode\",\"A\",\"supernode\",\"B\",\"related_to\"]",
+        "kind": "summary",
+        "source": {
+          "kind": "supernode",
+          "id": "A"
+        },
+        "target": {
+          "kind": "supernode",
+          "id": "B"
+        },
+        "relationType": "related_to",
+        "witnesses": [
+          {
+            "edgeId": "e1",
+            "sourceMembership": {
+              "nodeId": "a",
+              "communityId": "A",
+              "snapshotVersion": 1
+            },
+            "targetMembership": {
+              "nodeId": "b1",
+              "communityId": "B",
+              "snapshotVersion": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "[\"supernode\",\"B\",\"supernode\",\"C\",\"related_to\"]",
+        "kind": "summary",
+        "source": {
+          "kind": "supernode",
+          "id": "B"
+        },
+        "target": {
+          "kind": "supernode",
+          "id": "C"
+        },
+        "relationType": "related_to",
+        "witnesses": [
+          {
+            "edgeId": "e2",
+            "sourceMembership": {
+              "nodeId": "b2",
+              "communityId": "B",
+              "snapshotVersion": 1
+            },
+            "targetMembership": {
+              "nodeId": "c",
+              "communityId": "C",
+              "snapshotVersion": 1
+            }
+          }
+        ]
+      }
+    ],
+    "witnessEdges": [
+      {
+        "id": "e1",
+        "sourceId": "a",
+        "targetId": "b1",
+        "relationType": "related_to",
+        "weight": 0.5,
+        "confidence": 1,
+        "validFrom": "2026-09-09T00:00:00.000Z",
+        "validTo": null,
+        "txFrom": "2026-09-09T00:00:00.000Z",
+        "txTo": null,
+        "evidenceIds": [
+          "ev1"
+        ],
+        "metadata": {}
+      },
+      {
+        "id": "e2",
+        "sourceId": "b2",
+        "targetId": "c",
+        "relationType": "related_to",
+        "weight": 0.5,
+        "confidence": 1,
+        "validFrom": "2026-09-09T00:00:00.000Z",
+        "validTo": null,
+        "txFrom": "2026-09-09T00:00:00.000Z",
+        "txTo": null,
+        "evidenceIds": [
+          "ev2"
+        ],
+        "metadata": {}
+      }
+    ],
+    "labelTargets": [],
+    "omittedByBudget": {
+      "nodes": 0,
+      "supernodes": 0,
+      "drawnEdges": 0,
+      "labels": 3
+    }
+  },
+  "layout": {
+    "status": "success",
+    "identity": {
+      "source": {
+        "sourceId": "example-F3",
+        "contentDigest": "d7f161d0ea7f856af3431cb4dcd91264716db398fbb02a591b19585fcb97c614"
+      },
+      "versions": {
+        "graphVersion": 1,
+        "communityVersion": 1,
+        "layoutVersion": 1
+      },
+      "policy": {
+        "projectionRevision": "m3-projection-v1",
+        "layoutPolicyKey": "example-F3-layout",
+        "layoutPolicyDigest": "a70d1a7fb9d13a6f6450c84302d1e2bcf35f9ef7560895485c1dcff2799d4fb2"
+      },
+      "requestDigest": "7bbd153137ba2796d030aad98545899b17d4b7f6fc632c71fed02b7828851316"
+    },
+    "canonical": {
+      "graphVersion": 1,
+      "communityVersion": 1,
+      "layoutVersion": 1,
+      "positions": {},
+      "createdAt": "2026-09-09T00:00:00.000Z"
+    },
+    "supernodePositions": {
+      "A": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "B": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "C": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "motion": {
+      "mode": "static",
+      "reason": "initial",
+      "localSize": 0
+    }
+  },
+  "context": {
+    "format": "m3-context-v1",
+    "intent": {
+      "selectedNodeId": null,
+      "focusNodeId": null,
+      "expandedCommunityIds": [],
+      "lod": 1,
+      "excludedNodeIds": [],
+      "excludedEdgeIds": [],
+      "requiredBridges": [],
+      "contextLandmarkIds": [],
+      "budget": {
+        "device": "mobile",
+        "entities": 3,
+        "drawnEdges": 2,
+        "witnessEdges": 2,
+        "labels": 0
+      }
+    },
+    "camera": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 20
+      },
+      "target": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "up": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      }
+    },
+    "committedLayout": {
+      "status": "success",
+      "identity": {
+        "source": {
+          "sourceId": "example-F3",
+          "contentDigest": "d7f161d0ea7f856af3431cb4dcd91264716db398fbb02a591b19585fcb97c614"
+        },
+        "versions": {
+          "graphVersion": 1,
+          "communityVersion": 1,
+          "layoutVersion": 1
+        },
+        "policy": {
+          "projectionRevision": "m3-projection-v1",
+          "layoutPolicyKey": "example-F3-layout",
+          "layoutPolicyDigest": "a70d1a7fb9d13a6f6450c84302d1e2bcf35f9ef7560895485c1dcff2799d4fb2"
+        },
+        "requestDigest": "7bbd153137ba2796d030aad98545899b17d4b7f6fc632c71fed02b7828851316"
+      },
+      "canonical": {
+        "graphVersion": 1,
+        "communityVersion": 1,
+        "layoutVersion": 1,
+        "positions": {},
+        "createdAt": "2026-09-09T00:00:00.000Z"
+      },
+      "supernodePositions": {
+        "A": {
+          "x": -2,
+          "y": 0,
+          "z": 0
+        },
+        "B": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "C": {
+          "x": 2,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "motion": {
+        "mode": "static",
+        "reason": "initial",
+        "localSize": 0
+      }
+    }
+  },
+  "budgetRequest": {
+    "source": {
+      "sourceId": "example-F2",
+      "contentDigest": "1c147d8eb7de7fe450b0d7abbd3b1bdf3506338ba1f0ab3d683bda02e8104181"
+    },
+    "versions": {
+      "graphVersion": 1,
+      "communityVersion": 1,
+      "layoutVersion": 1
+    },
+    "policy": {
+      "projectionRevision": "m3-projection-v1",
+      "layoutPolicyKey": "example-F2-layout",
+      "layoutPolicyDigest": "8b2e10c438a05f9634edddfc96e3bd3f9c82fe8dfaab08f29fa2ded64a316e18"
+    },
+    "intent": {
+      "selectedNodeId": null,
+      "focusNodeId": "b",
+      "expandedCommunityIds": [],
+      "lod": 1,
+      "excludedNodeIds": [],
+      "excludedEdgeIds": [],
+      "requiredBridges": [
+        {
+          "edgeId": "e2",
+          "sourceCommunityId": "A",
+          "targetCommunityId": "B"
+        }
+      ],
+      "contextLandmarkIds": [],
+      "budget": {
+        "device": "mobile",
+        "entities": 1,
+        "drawnEdges": 1,
+        "witnessEdges": 0,
+        "labels": 1
+      }
+    }
+  },
+  "budgetConflict": {
+    "status": "budget-conflict",
+    "identity": {
+      "source": {
+        "sourceId": "example-F2",
+        "contentDigest": "1c147d8eb7de7fe450b0d7abbd3b1bdf3506338ba1f0ab3d683bda02e8104181"
+      },
+      "versions": {
+        "graphVersion": 1,
+        "communityVersion": 1,
+        "layoutVersion": 1
+      },
+      "policy": {
+        "projectionRevision": "m3-projection-v1",
+        "layoutPolicyKey": "example-F2-layout",
+        "layoutPolicyDigest": "8b2e10c438a05f9634edddfc96e3bd3f9c82fe8dfaab08f29fa2ded64a316e18"
+      },
+      "requestDigest": "219635354a171f8125bb4871178d33185e2994ff580f42aa2204bd4cc1c14daa"
+    },
+    "capacity": {
+      "device": "mobile",
+      "entities": 1,
+      "drawnEdges": 1,
+      "witnessEdges": 0,
+      "labels": 1
+    },
+    "required": {
+      "entities": 2,
+      "drawnEdges": 1,
+      "witnessEdges": 0,
+      "labels": 1
+    }
+  },
+  "invalidInput": {
+    "status": "invalid-input",
+    "issues": [
+      {
+        "code": "dangling-reference",
+        "path": [
+          "edges",
+          0,
+          "targetId"
+        ]
+      }
+    ]
+  },
+  "invalidMixedBranch": {
+    "status": "invalid-input",
+    "issues": [
+      {
+        "code": "dangling-reference",
+        "path": [
+          "edges",
+          0,
+          "targetId"
+        ]
+      }
+    ],
+    "graph": {}
+  }
+}

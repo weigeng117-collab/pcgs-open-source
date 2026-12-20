@@ -1,0 +1,46 @@
+{
+  "name": "personal-cognitive-graph",
+  "version": "0.1.0-foundation",
+  "private": true,
+  "description": "Personal Multiscale Continuous Cognitive Graph",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "packageManager": "pnpm@11.19.0",
+  "scripts": {
+    "dev": "cross-env NEXT_TELEMETRY_DISABLED=1 next dev --hostname 127.0.0.1",
+    "build": "cross-env NEXT_TELEMETRY_DISABLED=1 next build && node scripts/build-journal-offline.mjs",
+    "start": "cross-env NEXT_TELEMETRY_DISABLED=1 next start --hostname 127.0.0.1",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "cross-env NO_PROXY=127.0.0.1,localhost playwright test",
+    "verify": "pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "artifacts:clean": "node scripts/test-artifacts.cjs",
+    "artifacts:purge": "node scripts/test-artifacts.cjs --apply"
+  },
+  "dependencies": {
+    "@radix-ui/react-icons": "1.3.2",
+    "@react-three/fiber": "^9.8.1",
+    "next": "^16.3.4",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "three": "^0.185.1",
+    "three-forcegraph": "^1.43.4",
+    "zod": "^4.5.4",
+    "zustand": "^5.0.15"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@types/three": "^0.180.0",
+    "cross-env": "^10.0.0",
+    "eslint": "^9.35.0",
+    "eslint-config-next": "^16.3.4",
+    "typescript": "^5.9.2",
+    "vitest": "^5.0.0"
+  }
+}

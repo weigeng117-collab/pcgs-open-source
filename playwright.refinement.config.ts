@@ -1,0 +1,3 @@
+import {artifactConfig} from './scripts/playwright-artifacts';
+import {defineConfig} from '@playwright/test';
+export default defineConfig(artifactConfig('refinement',{testDir:'./e2e',testMatch:process.env.PCGS_ENDURANCE?'endurance.spec.ts':'refinement.spec.ts',workers:1,timeout:120000,expect:{timeout:10000},reporter:[['list'],['json',{outputFile:'output/refinement/report.json'}]],outputDir:'output/refinement/run',use:{baseURL:'http://127.0.0.1:3106',channel:'chromium',viewport:{width:1440,height:900},video:process.env.PCGS_ENDURANCE?'off':{mode:'on',size:{width:1440,height:900}},trace:process.env.PCGS_ENDURANCE?'off':'retain-on-failure',screenshot:'only-on-failure'}}));

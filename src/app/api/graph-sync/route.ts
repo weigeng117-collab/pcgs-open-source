@@ -1,0 +1,6 @@
+import {z} from 'zod';
+import {guardOrigin,authenticate,deviceStore,readLimitedJson} from '@/modules/data-retrieval/sync/server';
+import {readMacGraph,writeMacGraph} from '@/modules/data-retrieval/sync/graph';
+export const runtime='nodejs';export const dynamic='force-dynamic';
+const schema=z.discriminatedUnion('action',[z.object({action:z.literal('read')}).strict(),z.object({action:z.literal('publish'),graph:z.unknown(),baseHash:z.string().regex(/^[a-f0-9]{64}$/).nullable()}).strict()]);let active=0;
+export async function POST(request:Request){const headers={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'};try{guardOrigin(request);try{authenticate(request);}catch{return Response.json({error:'设备未配对或已撤销'},{status:401,headers});}if(active>=1)return Response.json({error:'Mac 正在校验图谱，请稍后重试'},{status:429,headers});active++;try{const body=schema.parse(await readLimitedJson(request,21*1024*1024));if(body.action==='read')return Response.json({remote:readMacGraph(deviceStore())},{headers});return Response.json(await writeMacGraph(deviceStore(),body.graph,body.baseHash),{headers});}finally{active--;}}catch(e){return Response.json({error:e instanceof z.ZodError?'图谱请求格式无效':e instanceof Error?e.message:'图谱同步失败'},{status:400,headers});}}

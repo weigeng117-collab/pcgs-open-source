@@ -1,0 +1,3 @@
+import {artifactConfig} from './scripts/playwright-artifacts';
+import {defineConfig} from '@playwright/test';
+export default defineConfig(artifactConfig('interaction-art',{testDir:'./e2e',testMatch:'interaction-art.spec.ts',workers:1,timeout:120000,reporter:[['list'],['json',{outputFile:`output/interaction-art/${process.env.PCGS_SAMPLE??'after'}/report.json`}]],outputDir:`output/interaction-art/${process.env.PCGS_SAMPLE??'after'}`,use:{baseURL:'http://127.0.0.1:3106',channel:'chromium',viewport:{width:1440,height:900},video:{mode:'on',size:{width:1440,height:900}},screenshot:'only-on-failure'}}));

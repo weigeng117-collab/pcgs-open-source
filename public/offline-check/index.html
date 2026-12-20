@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#142321"><title>PCGS · 离线验证</title><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./style.css"><script type="module" src="./app.mjs"></script></head>
+<body><main><header><span class="eyebrow">PCGS / DEVICE CHECK</span><h1>先把此刻留下。</h1><p>手机离线能力验证 · 仅填写合成测试文本</p></header>
+<aside>这是独立实验库，不是正式日记入口。不会读取现有知识库，不连接 AI，也没有同步。</aside>
+<section aria-label="准备状态"><p id="offline" role="status">正在准备离线页面…</p><p id="storage">正在检测本机存储…</p><button id="persist">申请持久存储</button><p id="origin"></p></section>
+<section><label for="draft">测试草稿</label><textarea id="draft" rows="8" maxlength="65536" placeholder="例如：今天在窗边读了一段书。🌱" disabled></textarea><p id="status" role="status" aria-live="polite">正在读取本机草稿…</p><div class="actions"><button id="save" disabled>保存测试文本</button><button id="reload">重新读取本机版本</button></div></section>
+<section><h2>上次保存的测试文本</h2><p id="saved" class="text">尚无</p></section>
+<section><h2>验证与恢复</h2><p>在线准备成功后断网，关闭页面再打开同一地址。检查上次文本，并输入新草稿后重开。</p><div class="actions"><button id="export">导出测试备份</button><label class="button" for="import">导入到独立恢复库</label><input id="import" type="file" accept="application/json,.json"></div><p id="backup" role="status"></p><a href="./index.html?restore=1">打开独立恢复库</a><p>关闭应用瞬间的最后输入不能保证落盘；以“草稿已保存”为准。持久存储申请也不等于永久保留，请单独备份。</p></section>
+<footer>设备测试通过之前：真实 iPhone / iPad、Safari 冷启动、系统强制关闭恢复均为未验证。</footer></main></body></html>

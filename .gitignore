@@ -1,0 +1,70 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# build and test output
+/.next
+/out
+/coverage
+/test-results
+/playwright-report
+
+# local environment
+.env*
+!.env.example
+
+# logs and editor files
+*.log
+.DS_Store
+Thumbs.db
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# task-local intermediates
+/tmp
+
+# Atlas local browser runs (selected evidence is retained under docs)
+/output/playwright/atlas/
+
+# Mac migration: generated output and local credentials
+node_modules/
+dist/
+build/
+.next/
+.cache/
+__pycache__/
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+credentials*.json
+secrets/
+output/
+outputs/
+test-results/
+playwright-report/
+.DS_Store
+
+# Bounded transient test evidence
+/.artifacts/
+
+# Generated, build-specific offline resource manifest
+/public/journal-sw.js
+
+# Local data and private exports
+*.sqlite*
+*.db
+*.zip
+/exports/
+/backups/
+/conversations.json

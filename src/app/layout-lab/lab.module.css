@@ -1,0 +1,12 @@
+.root { position:fixed; inset:0; width:100%; margin:0; padding:0; height:100dvh; min-height:0; overflow:hidden; display:grid; grid-template-columns:minmax(0,1fr) 320px; background:#0b141b; color:#e5eef1; font-family:system-ui,sans-serif; }
+.scene { min-width:0; min-height:0; position:relative; }
+.panel { overflow:auto; padding:24px; background:#14212b; border-left:1px solid #9cb2bf33; }
+.panel h1 { font:500 28px/1.2 SimSun,serif; margin:0 0 16px; }
+.panel p { font-size:13px; line-height:1.6; color:#9cb2bf; margin:8px 0; }
+.panel output { display:block; font:600 17px/1.5 ui-monospace,monospace; color:#86cbd0; margin:16px 0; }
+.controls { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.controls button { min-height:42px; padding:6px; border:1px solid #9cb2bf66; border-radius:5px; background:#0b141b; color:#e5eef1; font-size:13px; cursor:pointer; }
+.controls button:focus-visible { outline:2px solid #ffd699; outline-offset:2px; }
+.controls button:disabled { opacity:.4; cursor:default; }
+.empty { padding:24px; color:#9cb2bf; }
+@media(max-width:700px) { .root { grid-template-columns:1fr; grid-template-rows:minmax(0,1fr) auto; } .panel { border-left:0; border-top:1px solid #9cb2bf33; padding:12px 18px max(54px, env(safe-area-inset-bottom)); } .panel h1 { font-size:22px; margin-bottom:6px; } .panel p { margin:6px 0;line-height:1.45; } .panel output { margin:6px 0; } }

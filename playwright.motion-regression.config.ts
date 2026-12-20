@@ -1,0 +1,4 @@
+import {artifactConfig} from './scripts/playwright-artifacts';
+import {defineConfig} from '@playwright/test';
+const common=['atlas.spec.ts','atlas-v2.spec.ts','foundation.spec.ts','closed-loop.spec.ts'];
+export default defineConfig(artifactConfig('motion-regression',{testDir:'./e2e',workers:1,timeout:120000,reporter:[['list'],['json',{outputFile:process.env.PCGS_REGRESSION_REPORT??'output/living-cosmos/regression.json'}]],outputDir:'output/living-cosmos/regression',use:{baseURL:'http://127.0.0.1:3106',channel:'chromium',video:process.env.PCGS_RECORD==='0'?'off':{mode:'on',size:{width:1440,height:900}},trace:{mode:'on',screenshots:false,snapshots:true,sources:true},screenshot:'only-on-failure'},projects:[{name:'desktop',testMatch:[...common,'free-flight.spec.ts'],use:{viewport:{width:1440,height:900},deviceScaleFactor:1}},{name:'mobile',testMatch:common,use:{viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true}}]}));
